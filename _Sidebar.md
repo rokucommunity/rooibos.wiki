@@ -3,7 +3,7 @@
   * [Understanding test output](./Understanding-test-output)
   * [Controlling which tests run](./Controlling-which-tests-run)
   * [Using mocks and stubs](./Using-mocks-and-stubs)
-  * [API reference](./API-reference)
+  * [API reference](./Rooibos.brs.html)
   * [Assertion reference](./Assertion-reference)
   * [Integrating with your CI](./Integrating-with-your-CI)
   * [Backward compatibility](./Backward-compatibility)

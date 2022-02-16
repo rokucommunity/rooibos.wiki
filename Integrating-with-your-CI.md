@@ -1,4 +1,3 @@
-## Integrating with your CI
 <a name="easily-integrate-into-any-ci-system"></a>
 Rooibos does not have special test runners for outputting to files, or uploading to servers. However, that will not stop you integrating with your CI system.
 

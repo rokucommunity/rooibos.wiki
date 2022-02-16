@@ -1,4 +1,3 @@
-## Controlling which tests run
 <a name="easily-control-test-execution"></a>
 Rooibos is built to facilitate TDD, and other test-based developer workflows. For this reason, I made it _very easy_ to specify which tests run, so you can simply execute 1 or a few tests while developing, then more as you finish the method you are currently working with.
 

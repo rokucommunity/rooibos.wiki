@@ -1,4 +1,3 @@
-## Creating test suites
 <a name="organize-tests-by-suites-groups-and-cases"></a>
 
 Rooibos has a hiearchy of tests as follows:

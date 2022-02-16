@@ -1,4 +1,4 @@
-## Generate code coverage
+<a name="generate-code-coverage"></a>
 
 **THIS FEATURE IS NOT YET AVAILBALE - I WILL REENABLE THIS IN ROOIBOS 4.2** : If you want it sooner, I can tell you how to implement it - it's a cpl hours of work, I don't have time for right now.
 

@@ -1,4 +1,3 @@
-## Writing tests
 Rooibos tests must be placed within a group, which in turn must be placed inside a suite.
 
 Tests then comprise assertions, which can test if values are equal, like (using fuzzy logic), contain values, etc.

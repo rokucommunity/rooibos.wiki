@@ -1,4 +1,3 @@
-## Using mocks and stubs
 <a name="mocks-and-stubs"></a>
 Rooibos can be used for integration, behaviour, unit testing, and TDD. In many cases (particularly TDD and unit testing), we will not want to execute all of the methods invoked by our code; but will instead prefer to mock and stub those method calls.
 

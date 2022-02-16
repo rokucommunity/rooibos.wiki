@@ -1,4 +1,3 @@
-## Understanding test output
 Rooibos reports test output in an easy to read hiearhchical manner.
 
 <a name="readable-test-output"></a>

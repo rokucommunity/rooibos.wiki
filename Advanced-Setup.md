@@ -1,5 +1,3 @@
-## Advanced setup
-
 ### Global test setup
 
 I find it really handy to have my own BaseTestSuite, that extends `Rooibos.BaseTestSuite` and I use that as the base of all my tests. In this way I can easily use common utilities and use common beforeEach/setup for setting things up.

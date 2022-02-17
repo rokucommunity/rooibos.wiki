@@ -7,7 +7,7 @@
     * [stubs](./Mocks-and-stubs%3A-stubs)
     * [mocks](./Mocks-and-stubs%3A-mocks)
   * [API reference](https://georgejecook.github.io/rooibos)
-  * [Assertion reference](https://georgejecook.github.io/rooibos/module-BaseTestSuite.htmll)
+  * [Assertion reference](https://georgejecook.github.io/rooibos/module-BaseTestSuite.html)
   * [Integrating with your CI](./Integrating-with-your-CI)
   * [Backward compatibility](./Backward-compatibility)
   * [Advanced Setup](./Advanced-Setup)

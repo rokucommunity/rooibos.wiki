@@ -4,20 +4,17 @@ Stubs are Fakes which are not tracked. This means that you can execute your unit
 To create a stub, we use the `Stub` method:
 
 ```
-function Stub(target, methodName, expectedInvocations = 1, expectedArgs = invalid, returnValue = invalid) as object
+function StubCall(invocation, returnValue = invalid) as object
 ```
 
- - The target is the object which will have it's method replaced,
- - Method name is the name of the method to replace
- - expectedInvocations is the number of times we expect the method to be called
- - expectedArgs is an array of values we expect the method to be invoked with
- - returnValue is the value we wish to return
+ - invocation is a function pointer on a stubbable object, e.g. detailsVM.executeNetRequest
+ - returnValue is the value we wish to return - this can be left out, if we don't return anything (i.e. invalid)
 
 ##### A simple example
 Given a ViewModel, named DetailsVM, which has a method LoadDetails, as such:
 ```
-function LoadDetails()
-	isNetworkRequestExecuted = m.ExecuteNetRequest("http://my.data.com/get")
+function loadDetails()
+	isNetworkRequestExecuted = m.executeNetRequest("http://my.data.com/get")
 	m.isLoading = isNetworkRequestExecuted
 	m.isShowingError = not isNetworkRequestExecuted
 end function
@@ -26,11 +23,11 @@ end function
 We can use a stub, to facilitate testing against the network layer
 
 ```
-detailsVM = CreateDetailsVM()
+detailsVM = createDetailsVM()
 returnJson = {success:false}
-m.Stub(detailsVM,"ExecuteNetRequest", invalid, returnJson)
+m.stubCall(detailsVM.executeNetRequest, returnJson)
 
-detailsVM.LoadDetails()
+detailsVM.loadDetails()
 
 m.assertFalse(detailsVM.isLoading)
 m.assertTure(detailsVM.isShowingError)

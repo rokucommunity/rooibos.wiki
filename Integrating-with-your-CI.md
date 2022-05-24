@@ -3,28 +3,16 @@ Rooibos does not have special test runners for outputting to files, or uploading
 
 Becuase the test output has a convenient status at the end of the output, you can simply parse the last line of output from the telnet session to ascertain if your CI build's test succeeded or failed.
 
-Note that rooibos doesn't need any special paramters to run. If you follow the standard setup the tests will run. Simply ensure that your build system includes, or does not include rooibosDist.brs (and better still, _all_ of your tests), depending on whether you wish to run the tests or not.
+It is pretty straightforward, from your ci to do the following:
+  - build your test config, using bsc
+  - deploy to your roku device, using [roku-deploy](https://github.com/rokucommunity/roku-deploy/blob/master/README.md) - you can put the settings for your device in the bsconfig-test file
+  - telet into the box to retrieve the results
 
-An example make target might look like
+A more advanced way to do this is have a javascript, which does this for you, which I will add in due course.
 
-```
-#amount of time to wait for unit test execution
-ROKU_TEST_WAIT_DURATION=5
-ROKU_TEST_ID=[Some identifiter for your tests, should be set by CI as the buildid/git hash]
+## Coming soon
 
-continuousIntegration: build install
-	echo "Running Rooibos Unit Tests"
-	curl -d '' "http://${ROKU_DEV_TARGET}:8060/keypress/home"
-	curl -d '' "http://${ROKU_DEV_TARGET}:8060/launch/dev?"
-	-sleep ${ROKU_TEST_WAIT_DURATION} | telnet ${ROKU_DEV_TARGET} 8085 | tee dist/test.log
-	echo "=================== CI TESTS FINISHED =================== "
-
-	if tail -2 dist/test.log | head | grep -q "RESULT: Success"; then echo "SUCCESS"; else exit -1; fi
-
-```
-
-In the above example, we pipe the output of the telnet session to `dist/test.log`, wait for the test execution to finish, and finally, parse the line of test output to check for the SUCCESS flag.
-
+instructions on how to do this, using js
 
 ## Coming soon.
 
